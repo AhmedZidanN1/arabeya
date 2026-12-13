@@ -360,6 +360,25 @@
    "mode": "hybrid",
    "slug": "wooden-abacus",
    "alt": "عداد خشب للأطفال — ألعاب أطفال من متجر arabeya"
+  },
+  {
+   "name": "طقم حلقات ترتيب للبيبي",
+   "cat": "toys",
+   "sub": "ألعاب أطفال",
+   "price_egp": 1004,
+   "price_usd": 18.5,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/baby-stacking-rings.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "حلقات ملوّنة بترتيب الحجم، بتساعد البيبي على الترتيب والمسك.",
+   "mode": "hybrid",
+   "slug": "baby-stacking-rings",
+   "alt": "طقم حلقات ترتيب للبيبي — ألعاب أطفال من متجر arabeya"
   }
  ],
  "hero": [

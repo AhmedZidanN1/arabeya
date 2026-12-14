@@ -645,6 +645,56 @@
    "mode": "hybrid",
    "slug": "satin-slip-dress-red",
    "alt": "فستان ساتان قصير — فساتين من متجر arabeya"
+  },
+  {
+   "name": "قميص نوم ساتان طويل",
+   "cat": "women",
+   "sub": "ملابس نسائية",
+   "price_egp": 1156,
+   "price_usd": 21.31,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/satin-nightgown-green.webp",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "أخضر"
+   ],
+   "desc": "قميص نوم ساتان طويل بحمالات رقيقة وقصة مايلة، ناعم على الجسم وبيتداري بسهولة.",
+   "mode": "hybrid",
+   "slug": "satin-nightgown-green",
+   "alt": "قميص نوم ساتان طويل — ملابس نسائية من متجر arabeya"
+  },
+  {
+   "name": "فستان ساتان بحمالات",
+   "cat": "fashion",
+   "sub": "فساتين",
+   "price_egp": 2004,
+   "price_usd": 36.94,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/satin-slip-dress-black.webp",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "أسود"
+   ],
+   "desc": "فستان ساتان قصير بحمالات وقصة مائلة عند الرقبة، ينفع للخروج والسواريه.",
+   "mode": "hybrid",
+   "slug": "satin-slip-dress-black",
+   "alt": "فستان ساتان بحمالات — فساتين من متجر arabeya"
   }
  ],
  "hero": [

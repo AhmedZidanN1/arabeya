@@ -626,6 +626,25 @@
    "mode": "hybrid",
    "slug": "cargo-pants-olive",
    "alt": "بنطلون كارجو واسع — ملابس نسائية من متجر arabeya"
+  },
+  {
+   "name": "فستان ساتان قصير",
+   "cat": "women",
+   "sub": "فساتين",
+   "price_egp": 446,
+   "price_usd": 8.22,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/satin-slip-dress-red.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "فستان ساتان بحمالات رفيعة وقصة ضيقة بكسرات أمامية",
+   "mode": "hybrid",
+   "slug": "satin-slip-dress-red",
+   "alt": "فستان ساتان قصير — فساتين من متجر arabeya"
   }
  ],
  "hero": [

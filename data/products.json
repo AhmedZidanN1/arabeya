@@ -119,7 +119,7 @@
    "name": "لعبة فرز أشكال هندسية خشبية",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 585,
+   "price_egp": 1030,
    "price_usd": 10.78,
    "was_egp": 0,
    "discount": 0,
@@ -132,13 +132,18 @@
    "desc": "لعبة فرز أشكال هندسية خشبية — ضمن ألعاب أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "wooden-shape-sorting-toy",
-   "alt": "لعبة فرز أشكال هندسية خشبية — ألعاب أطفال من متجر arabeya"
+   "alt": "لعبة فرز أشكال هندسية خشبية — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256811431521881",
+   "supplier_cost_egp": 685,
+   "supplier_price_usd": 12.68
   },
   {
    "name": "بازل خشبي ثلاثي الأبعاد على شكل حيوانات",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 360,
+   "price_egp": 530,
    "price_usd": 6.66,
    "was_egp": 0,
    "discount": 0,
@@ -151,13 +156,18 @@
    "desc": "بازل خشبي ثلاثي الأبعاد على شكل حيوانات — ضمن ألعاب أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "wooden-animal-tangram-puzzle",
-   "alt": "بازل خشبي ثلاثي الأبعاد على شكل حيوانات — ألعاب أطفال من متجر arabeya"
+   "alt": "بازل خشبي ثلاثي الأبعاد على شكل حيوانات — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806675663293",
+   "supplier_cost_egp": 355,
+   "supplier_price_usd": 6.55
   },
   {
    "name": "بازل خشبي ثلاثي الأبعاد — كائنات بحرية",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 330,
+   "price_egp": 325,
    "price_usd": 6.04,
    "was_egp": 0,
    "discount": 0,
@@ -170,13 +180,18 @@
    "desc": "بازل خشبي ثلاثي الأبعاد — كائنات بحرية — ضمن ألعاب أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "wooden-sea-animals-puzzle",
-   "alt": "بازل خشبي ثلاثي الأبعاد — كائنات بحرية — ألعاب أطفال من متجر arabeya"
+   "alt": "بازل خشبي ثلاثي الأبعاد — كائنات بحرية — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807670980263",
+   "supplier_cost_egp": 175,
+   "supplier_price_usd": 3.19
   },
   {
    "name": "لعبة ذاكرة تطابق الصور للأطفال",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 145,
+   "price_egp": 370,
    "price_usd": 2.66,
    "was_egp": 0,
    "discount": 0,
@@ -189,13 +204,18 @@
    "desc": "لعبة ذاكرة تطابق الصور للأطفال — ضمن ألعاب أطفال. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "memory-matching-game-kids",
-   "alt": "لعبة ذاكرة تطابق الصور للأطفال — ألعاب أطفال من متجر arabeya"
+   "alt": "لعبة ذاكرة تطابق الصور للأطفال — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806851924867",
+   "supplier_cost_egp": 220,
+   "supplier_price_usd": 4.09
   },
   {
    "name": "سكوتر أطفال بالقعدة",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 2250,
+   "price_egp": 2865,
    "price_usd": 41.47,
    "was_egp": 0,
    "discount": 0,
@@ -208,13 +228,18 @@
    "desc": "سكوتر بعجلات وبقعدة، بيتحرك بالرجلين وبينمي التوازن.",
    "mode": "hybrid",
    "slug": "kids-scooter-board-seat",
-   "alt": "سكوتر أطفال بالقعدة — ألعاب أطفال من متجر arabeya"
+   "alt": "سكوتر أطفال بالقعدة — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813599958835",
+   "supplier_cost_egp": 1910,
+   "supplier_price_usd": 35.29
   },
   {
    "name": "ساحة لعب بيبي بالحواجز",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 1702,
+   "price_egp": 3930,
    "price_usd": 31.37,
    "was_egp": 0,
    "discount": 0,
@@ -227,13 +252,18 @@
    "desc": "ساحة لعب ملوّنة بحواجز وعلق، بتشغل البيبي وتحميه.",
    "mode": "hybrid",
    "slug": "baby-play-gym-fence",
-   "alt": "ساحة لعب بيبي بالحواجز — ألعاب أطفال من متجر arabeya"
+   "alt": "ساحة لعب بيبي بالحواجز — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256811903392311",
+   "supplier_cost_egp": 2620,
+   "supplier_price_usd": 48.37
   },
   {
    "name": "عداد خشب للأطفال",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 338,
+   "price_egp": 315,
    "price_usd": 6.23,
    "was_egp": 0,
    "discount": 0,
@@ -246,13 +276,18 @@
    "desc": "عداد خشب بحلقات ملوّنة، بيساعد الطفل يتعلم العد.",
    "mode": "hybrid",
    "slug": "wooden-abacus",
-   "alt": "عداد خشب للأطفال — ألعاب أطفال من متجر arabeya"
+   "alt": "عداد خشب للأطفال — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256811727557869",
+   "supplier_cost_egp": 165,
+   "supplier_price_usd": 3.05
   },
   {
    "name": "طقم حلقات ترتيب للبيبي",
    "cat": "toys",
    "sub": "ألعاب أطفال",
-   "price_egp": 1004,
+   "price_egp": 275,
    "price_usd": 18.5,
    "was_egp": 0,
    "discount": 0,
@@ -265,13 +300,18 @@
    "desc": "حلقات ملوّنة بترتيب الحجم، بتساعد البيبي على الترتيب والمسك.",
    "mode": "hybrid",
    "slug": "baby-stacking-rings",
-   "alt": "طقم حلقات ترتيب للبيبي — ألعاب أطفال من متجر arabeya"
+   "alt": "طقم حلقات ترتيب للبيبي — ألعاب أطفال من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013238107295",
+   "supplier_cost_egp": 125,
+   "supplier_price_usd": 2.34
   },
   {
    "name": "طقم أساور خرز",
    "cat": "fashion",
    "sub": "أحذية وأكسسوارات",
-   "price_egp": 164,
+   "price_egp": 290,
    "price_usd": 3.02,
    "was_egp": 0,
    "discount": 0,
@@ -284,13 +324,18 @@
    "desc": "طقم ٤ أساور خرز بألوان هادئة، مقاس مرن يناسب كل المعصم",
    "mode": "hybrid",
    "slug": "beaded-bracelet-set-4",
-   "alt": "طقم أساور خرز — أحذية وأكسسوارات من متجر arabeya"
+   "alt": "طقم أساور خرز — أحذية وأكسسوارات من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006860877221",
+   "supplier_cost_egp": 140,
+   "supplier_price_usd": 2.55
   },
   {
    "name": "كارديجان نسائي",
    "cat": "fashion",
    "sub": "ملابس نسائية",
-   "price_egp": 1070,
+   "price_egp": 1485,
    "price_usd": 19.72,
    "was_egp": 0,
    "discount": 0,
@@ -303,13 +348,18 @@
    "desc": "كارديجان بأزرار وأكمام طويلة، قصة قصيرة تناسب الجينز",
    "mode": "hybrid",
    "slug": "cardigan-vneck-women",
-   "alt": "كارديجان نسائي — ملابس نسائية من متجر arabeya"
+   "alt": "كارديجان نسائي — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006997351801",
+   "supplier_cost_egp": 990,
+   "supplier_price_usd": 18.31
   },
   {
    "name": "طماق رياضية",
    "cat": "fashion",
    "sub": "ملابس نسائية",
-   "price_egp": 1334,
+   "price_egp": 830,
    "price_usd": 24.59,
    "was_egp": 0,
    "discount": 0,
@@ -322,13 +372,18 @@
    "desc": "طماق رياضي بخصر عالي ومرن، مناسب للجيم واليوغا",
    "mode": "hybrid",
    "slug": "leggings-sport-blue",
-   "alt": "طماق رياضية — ملابس نسائية من متجر arabeya"
+   "alt": "طماق رياضية — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006966422375",
+   "supplier_cost_egp": 555,
+   "supplier_price_usd": 10.25
   },
   {
    "name": "طماق رياضي رمادي",
    "cat": "fashion",
    "sub": "ملابس نسائية",
-   "price_egp": 1166,
+   "price_egp": 1290,
    "price_usd": 21.49,
    "was_egp": 0,
    "discount": 0,
@@ -341,13 +396,18 @@
    "desc": "طماق رياضي خفيف بخصر عالي، قماش يشد الجسم",
    "mode": "hybrid",
    "slug": "leggings-sport-grey",
-   "alt": "طماق رياضي رمادي — ملابس نسائية من متجر arabeya"
+   "alt": "طماق رياضي رمادي — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005011542491530",
+   "supplier_cost_egp": 860,
+   "supplier_price_usd": 15.92
   },
   {
    "name": "هودي نسائي",
    "cat": "fashion",
    "sub": "ملابس نسائية",
-   "price_egp": 1526,
+   "price_egp": 1630,
    "price_usd": 28.13,
    "was_egp": 0,
    "discount": 0,
@@ -360,13 +420,18 @@
    "desc": "هودي قطن بقصة واسعة وجيب أمامي، للاستخدام اليومي",
    "mode": "hybrid",
    "slug": "hoodie-women-grey",
-   "alt": "هودي نسائي — ملابس نسائية من متجر arabeya"
+   "alt": "هودي نسائي — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006711317775",
+   "supplier_cost_egp": 1085,
+   "supplier_price_usd": 20.06
   },
   {
    "name": "بدلة سباحة رياضية",
    "cat": "fashion",
    "sub": "ملابس نسائية",
-   "price_egp": 1624,
+   "price_egp": 3585,
    "price_usd": 29.93,
    "was_egp": 0,
    "discount": 0,
@@ -379,13 +444,18 @@
    "desc": "بدلة سباحة منتج واحدة بقصة رياضية، قماش يشد الجسم",
    "mode": "hybrid",
    "slug": "swimsuit-sport-one-piece",
-   "alt": "بدلة سباحة رياضية — ملابس نسائية من متجر arabeya"
+   "alt": "بدلة سباحة رياضية — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012172685873",
+   "supplier_cost_egp": 2390,
+   "supplier_price_usd": 44.19
   },
   {
    "name": "بنطلون جينز مستقيم",
    "cat": "clothing",
    "sub": "ملابس",
-   "price_egp": 3146,
+   "price_egp": 4395,
    "price_usd": 57.98,
    "was_egp": 0,
    "discount": 0,
@@ -398,13 +468,18 @@
    "desc": "جينز رجالي مستقيم القصة بخامة سميكة وغسلة عتيقة",
    "mode": "hybrid",
    "slug": "straight-leg-jeans",
-   "alt": "بنطلون جينز مستقيم — ملابس من متجر arabeya"
+   "alt": "بنطلون جينز مستقيم — ملابس من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005010799220373",
+   "supplier_cost_egp": 2930,
+   "supplier_price_usd": 54.09
   },
   {
    "name": "فيست تريكو برقبة V",
    "cat": "clothing",
    "sub": "ملابس",
-   "price_egp": 1022,
+   "price_egp": 740,
    "price_usd": 18.84,
    "was_egp": 0,
    "discount": 0,
@@ -417,13 +492,18 @@
    "desc": "فيست تريكو ناعم برقبة V، مناسب فوق القميص",
    "mode": "hybrid",
    "slug": "knit-vest-v-neck",
-   "alt": "فيست تريكو برقبة V — ملابس من متجر arabeya"
+   "alt": "فيست تريكو برقبة V — ملابس من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005009769077585",
+   "supplier_cost_egp": 495,
+   "supplier_price_usd": 9.17
   },
   {
    "name": "جيبة بليسيه بحزام",
    "cat": "clothing",
    "sub": "ملابس",
-   "price_egp": 2710,
+   "price_egp": 4230,
    "price_usd": 49.95,
    "was_egp": 0,
    "discount": 0,
@@ -436,13 +516,18 @@
    "desc": "جيبة بليسيه بقصة A وقصة عالية بحزام",
    "mode": "hybrid",
    "slug": "pleated-midi-skirt",
-   "alt": "جيبة بليسيه بحزام — ملابس من متجر arabeya"
+   "alt": "جيبة بليسيه بحزام — ملابس من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813108048666",
+   "supplier_cost_egp": 2820,
+   "supplier_price_usd": 52.05
   },
   {
    "name": "جاكيت مبطن بطبعة زهور",
    "cat": "clothing",
    "sub": "ملابس",
-   "price_egp": 1532,
+   "price_egp": 1150,
    "price_usd": 28.24,
    "was_egp": 0,
    "discount": 0,
@@ -455,13 +540,18 @@
    "desc": "جاكيت مبطن بطبعة زهور وقلنسوة، مناسب للخروج",
    "mode": "hybrid",
    "slug": "floral-padded-jacket",
-   "alt": "جاكيت مبطن بطبعة زهور — ملابس من متجر arabeya"
+   "alt": "جاكيت مبطن بطبعة زهور — ملابس من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256805900133727",
+   "supplier_cost_egp": 765,
+   "supplier_price_usd": 14.13
   },
   {
    "name": "جيبة جلد صناعي",
    "cat": "women",
    "sub": "ملابس نسائية",
-   "price_egp": 1222,
+   "price_egp": 215,
    "price_usd": 22.52,
    "was_egp": 0,
    "discount": 0,
@@ -474,13 +564,18 @@
    "desc": "جيبة جلد صناعي بقصة ضيقة ورباط جانبي، بحزام خصر مطاطي",
    "mode": "hybrid",
    "slug": "faux-leather-skirt",
-   "alt": "جيبة جلد صناعي — ملابس نسائية من متجر arabeya"
+   "alt": "جيبة جلد صناعي — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256811980730507",
+   "supplier_cost_egp": 65,
+   "supplier_price_usd": 1.2
   },
   {
    "name": "بنطلون كارجو واسع",
    "cat": "women",
    "sub": "ملابس نسائية",
-   "price_egp": 1730,
+   "price_egp": 3180,
    "price_usd": 31.89,
    "was_egp": 0,
    "discount": 0,
@@ -493,13 +588,18 @@
    "desc": "بنطلون كارجو بخصر عالي وجيوب جانبية، قصة واسعة مريحة",
    "mode": "hybrid",
    "slug": "cargo-pants-olive",
-   "alt": "بنطلون كارجو واسع — ملابس نسائية من متجر arabeya"
+   "alt": "بنطلون كارجو واسع — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256809452893722",
+   "supplier_cost_egp": 2120,
+   "supplier_price_usd": 39.14
   },
   {
    "name": "فستان ساتان قصير",
    "cat": "women",
    "sub": "فساتين",
-   "price_egp": 446,
+   "price_egp": 2000,
    "price_usd": 8.22,
    "was_egp": 0,
    "discount": 0,
@@ -512,13 +612,18 @@
    "desc": "فستان ساتان بحمالات رفيعة وقصة ضيقة بكسرات أمامية",
    "mode": "hybrid",
    "slug": "satin-slip-dress-red",
-   "alt": "فستان ساتان قصير — فساتين من متجر arabeya"
+   "alt": "فستان ساتان قصير — فساتين من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806880741811",
+   "supplier_cost_egp": 1335,
+   "supplier_price_usd": 24.63
   },
   {
    "name": "فستان نوم ساتان بقصة سليب",
    "cat": "women",
    "sub": "ملابس نسائية",
-   "price_egp": 1156,
+   "price_egp": 2320,
    "price_usd": 21.31,
    "was_egp": 0,
    "discount": 0,
@@ -537,13 +642,18 @@
    "desc": "فستان نوم ساتان بقصة سليب بحمالات رقيقة وقصة مايلة، ناعم على الجسم وبيتداري بسهولة.",
    "mode": "hybrid",
    "slug": "satin-nightgown-green",
-   "alt": "فستان نوم ساتان بقصة سليب — ملابس نسائية من متجر arabeya"
+   "alt": "فستان نوم ساتان بقصة سليب — ملابس نسائية من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256803671513872",
+   "supplier_cost_egp": 1545,
+   "supplier_price_usd": 28.5
   },
   {
    "name": "فستان ساتان بحمالات",
    "cat": "fashion",
    "sub": "فساتين",
-   "price_egp": 2004,
+   "price_egp": 1500,
    "price_usd": 36.94,
    "was_egp": 0,
    "discount": 0,
@@ -562,16 +672,12 @@
    "desc": "فستان ساتان قصير بحمالات وقصة مائلة عند الرقبة، ينفع للخروج والسواريه.",
    "mode": "hybrid",
    "slug": "satin-slip-dress-black",
-   "alt": "فستان ساتان بحمالات — فساتين من متجر arabeya"
+   "alt": "فستان ساتان بحمالات — فساتين من متجر arabeya",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256810466039778",
+   "supplier_cost_egp": 1000,
+   "supplier_price_usd": 18.49
   }
- ],
- "hero": [
-  "baby-doll-30cm-washable",
-  "3d-wooden-puzzle-early-learning",
-  "car-race-track-garage-petrol-station"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
